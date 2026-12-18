@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プライバシーポリシー | NOLV</title>
+<meta name="description" content="NOLVにおけるデータの取り扱いとGoogleログインについて。">
+<link href="/style.css" rel="stylesheet">
+</head>
+<body>
+<header><nav aria-label="メイン"><a href="/" class="brand">NOLV</a><a href="/privacy.html">プライバシーポリシー</a></nav></header>
+<main>
+<h1>プライバシーポリシー</h1>
+<p>お問い合わせ先: <a href="mailto:lean.stayhard@gmail.com">lean.stayhard@gmail.com</a></p>
+<p>運営者: 個人開発者 國米一心（Isshin Kokumai）<br>対象アプリ: NOLV（iOS）<br>制定日・発効日: 2026-11-12<br>最終更新日: 2026-12-18</p>
+<p>本ポリシーは、運営者が提供するiOSアプリ「NOLV」における情報の取り扱いを説明します。</p>
+<p>このポリシーは、NOLV（旧Lean）の端末保存版と、アカウント連携に対応した更新版の情報の取り扱いを説明します。アカウント連携に関する項目は、対応版でログイン・プロフィール設定を利用する場合に適用します。対応する機能・プランはアプリ内の表示をご確認ください。</p>
+<h2>1. 端末内のワークアウト記録</h2>
+<p>種目、重量、回数、日時、実施セット、ルーティン、スケジュール、トレーニングの目標、ルーティンに設定した自分の写真は、記録・比較・表示のために端末内へ保存します。これらの全履歴をNOLVのサーバーへ自動送信する機能はありません。ワークアウト記録のクラウドバックアップは提供していません。</p>
+<h2>2. ログインとアカウント</h2>
+<p>対応版では、Apple、Googleなど、アプリで有効になっている外部サービスを使ってログインします。LINEなど準備中の接続は、利用できる状態になったものからアプリへ表示します。</p>
+<p>認証に必要なサービス側のユーザー識別子、NOLVのアカウントID、サービスから提供されるメールアドレスやプロフィール情報を、認証・アカウントの管理・不正利用防止のために扱います。提供される情報は、選択したサービスと許可内容によって異なります。外部サービスのパスワードをNOLVへ入力・保存する必要はありません。</p>
+<p>認証とプロフィールの保存にはSupabaseを利用します。NOLVの本番データベースとプロフィール画像の保存先は東京リージョンに構成しています。外部の認証サービスや基盤の処理・ログ・バックアップ等については、各提供者の設定およびポリシーも適用されます。</p>
+<h2>3. プロフィールの同期と公開範囲</h2>
+<p>ログイン中は、設定した表示名、選択したアイコンまたはプロフィール写真、Tier、背景・パック等の表示設定をサーバーへ保存します。Tierはワークアウトの完了状況をもとにしたアプリ内の段階情報です。種目別の重量・回数・全履歴や、個人的な目標をプロフィール同期として送信することはありません。</p>
+<p>これらは認証済みのほかの利用者から参照可能なプロフィール情報です。写真を選ぶ場合はプロフィールに使用してよいものを選んでください。本名を表示名にする必要はありません。</p>
+<p>プロフィール写真はアクセス制御された非公開の保存先へ保存し、表示には有効期限付きのURLを使用します。写真を変更・削除した場合は、対応するサーバー上のプロフィール写真の削除を行います。</p>
+<h2>4. Feedと画像の共有</h2>
+<p>今回の更新ではFeedは提供予定の案内を表示します。ワークアウトが自動的に公開投稿されることはありません。Feedを提供する際には、投稿する情報と公開範囲を説明し、利用者の操作によって送信する仕組みとします。</p>
+<p>成果カードは端末内で生成します。写真保存・ファイル保存・外部共有などを選択したときに、利用者が指定した保存先やサービスへ情報が渡ります。利用できる保存・共有機能はプランによって異なります。共有先には、そのサービスのポリシーが適用されます。</p>
+<h2>5. 解析・追跡と運用ログ</h2>
+<p>広告、広告目的の追跡、第三者の行動解析SDKは使用していません。</p>
+<p>認証やサーバー通信に伴って、基盤上でIPアドレス、アクセス時刻、認証・エラー等の技術的なログが記録される場合があります。これらは認証、不正利用防止、障害対応、サービスの運用のために使用し、基盤の保存設定に従って保持します。</p>
+<h2>6. 通知と写真の権限</h2>
+<p>休憩タイマーの通知は、利用者が許可した場合に端末内で設定するローカル通知です。通知の許可はiPhoneの設定から変更できます。休憩タイマーと通知の利用可否はプランによって異なります。</p>
+<p>自分の写真の選択にはiOS標準の写真選択画面を使用します。成果カードを写真へ保存する場合は写真ライブラリへの追加許可を求めます。写真選択や保存を利用しなくても、基本のワークアウト記録は利用できます。</p>
+<h2>7. 購入</h2>
+<p>有料機能の購入・支払いはAppleのApp Storeが処理します。運営者はクレジットカード番号等の決済情報を受け取りません。アプリはStoreKitによって端末上で購入権利を確認し、購入取引をNOLV独自のサーバーへ送信していません。</p>
+<p>実際の販売価格・契約期間・有効な商品は、アプリの購入画面およびAppleの確認画面に表示します。買い切りと自動更新の契約は異なります。復元はアプリ内の「購入を復元」、解約はAppleの「サブスクリプション」から行えます。NOLVからのサインアウトやアカウント削除は、Appleの購読を自動的に解約する操作ではありません。</p>
+<h2>8. 保存期間と削除</h2>
+<p>端末の記録は、利用者がアプリ内で削除・初期化するまで保持されます。アカウントの削除と端末内のワークアウト記録の削除は別の操作です。端末の記録を消す場合は、アプリのデータ管理を利用してください。</p>
+<p>対応版では、アプリの「プロフィール → アカウント」から、アカウントとサーバー上のプロフィール・画像等の削除を実行できます。Apple連携では必要な再認証と認証情報の失効を行います。削除にはサーバーと通信できる状態が必要です。削除完了はアプリの結果表示で確認してください。運用ログや基盤のバックアップ等は、それぞれの保存設定に従って残る場合があります。</p>
+<p>写真アプリに保存した画像、共有済みの情報、自分で書き出したファイル、OSのバックアップまで同時に消えるわけではありません。各保存先で管理・削除してください。</p>
+<h2>9. 書き出しと端末のバックアップ</h2>
+<p>JSONの書き出し・取り込み・復元は、利用者が管理するファイルを使う機能です。利用可否はプランによって異なります。書き出したファイルには記録等が含まれるため、安全な保存先を選んでください。NOLVへのログインだけでは、別の端末へワークアウト記録を復元できません。</p>
+<p>生成した共有画像を一時キャッシュに保存する場合があります。古いキャッシュの削除処理は行いますが、一定時刻の削除を保証するものではありません。OSのバックアップや写真の同期を有効にしている場合、OS・保存先の設定に応じて情報が端末外へ保存される場合があります。</p>
+<h2>10. 問い合わせ・外部サービス・変更</h2>
+<p>問い合わせ窓口は、このページおよびサポートページに記載の連絡先です。問い合わせで受け取った連絡先・本文・任意の添付情報は、対応のために使用します。不要な個人情報、認証コード、秘密キー、パスワードを送信しないでください。端末内にしかない記録を運営者が遠隔で復元・消去することはできません。</p>
+<p>関連サービス：</p>
+<ul><li><a href="https://www.apple.com/legal/privacy/">Appleのプライバシーポリシー</a></li><li><a href="https://policies.google.com/privacy">Googleのプライバシーポリシー</a></li><li><a href="https://www.lycorp.co.jp/ja/company/privacypolicy/">LINEヤフーのプライバシーポリシー</a></li><li><a href="https://supabase.com/privacy">Supabaseのプライバシーポリシー</a></li><li><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">公開サイトをホストするGitHubのプライバシー声明</a></li></ul>
+<p>NOLVは13歳未満の子どもを対象としたアプリではありません。情報の取り扱いを変更するときは、このページを更新し、必要な説明を提供します。</p>
+<h2>English summary</h2>
+<p>NOLV keeps detailed workout logs, routines, goals and routine photos on the device. It does not automatically upload the complete workout history or provide cloud backup of workout logs.</p>
+<p>Account-enabled versions use the external sign-in services displayed in the app. Supabase stores authentication and account information, including provider identifiers and any email or profile information supplied by the selected provider. While signed in, your chosen display name, icon or profile photo, Tier and appearance settings are synchronized. Profile information can be viewed by other authenticated users. Tier is derived from workout completion; detailed exercise logs and personal goals are not part of profile synchronization.</p>
+<p>Infrastructure may retain technical access and authentication logs for operation, security and troubleshooting. NOLV does not use advertising, advertising tracking or third-party behavioral analytics SDKs. In this release, Feed shows a coming-soon notice.</p>
+<p>Share cards are generated on the device and leave it when you select an export, sharing or Photos destination. Access to these features, history, the rest timer and JSON backup depends on the plan. Apple processes purchases; the developer does not receive card information or upload StoreKit transactions to NOLV servers.</p>
+<p>Account deletion removes the account and its server profile and images. Local workout records are managed separately. Signing out or deleting the NOLV account does not cancel an Apple subscription. Manage subscriptions through Apple and local records through the app's data settings. Exported files, saved images and OS backups must be managed at their own destinations.</p>
+<p>関連ページ: <a href="https://subsequent-pillow-788.notion.site/416998b2a51881e2b8e8ccadaaf5b8a5">NOLV サポート</a></p>
+</main>
+</body>
+</html>
